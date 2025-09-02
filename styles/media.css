@@ -1,0 +1,38 @@
+@media screen and (max-width:760px){
+  
+    header{
+        flex-direction: column;
+    }
+    main{
+        flex-direction: column;
+        text-align: center;
+    }
+    h2{
+        font-size: 38px;
+
+    }
+    form{
+    margin: 0 auto;
+    width: 90%;
+    }
+
+    input{
+        align-self: center;
+         width: 100%;
+
+    }
+
+    input[type="submit"] {
+        width: 100%;
+    }
+
+    img{
+        display: none;
+    }
+    ul{
+        text-align: center;
+        padding: 0;
+
+    }
+
+}
